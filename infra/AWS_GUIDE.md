@@ -399,22 +399,3 @@ def fire_aws_lambda_notification(payload: dict):
 ```
 
 ---
-
-## 4. Academic Viva / Presentation Defense Cheat Sheet
-
-When presenting this project to your professor for **Advanced Cloud Computing**, highlight these points:
-
-1. **Why Lambda instead of EC2?**
-   > *"Rather than manually provisioning EC2 virtual machines, managing OS patching, and configuring autoscaling groups, we adopted AWS Lambda as a serverless compute platform. Using the Mangum adapter, the entire FastAPI application runs inside a Lambda function exposed via a Lambda Function URL — providing automatic scaling, built-in HTTPS, and a true pay-per-request model with zero idle cost."*
-
-2. **Why Amazon RDS instead of running PostgreSQL on an instance?**
-   > *"Amazon RDS provides managed relational database capabilities including automated daily snapshots, point-in-time recovery (PITR), multi-AZ automatic failover for high availability, and automated security patch management with zero manual database administration."*
-
-3. **How is security handled across services?**
-   > *"We avoided storing sensitive secrets (such as JWT encryption keys and database connection strings) in source code or unencrypted server files. We centralized credentials in AWS Secrets Manager, encrypted at rest using AWS KMS, and granted least-privilege access using IAM service execution roles."*
-
-4. **How are notifications processed asynchronously?**
-   > *"Instead of having the main web API block on external network I/O to send emails, the FastAPI backend invokes AWS Lambda asynchronously (`InvocationType='Event'`). Lambda executes in an isolated serverless runtime and integrates with Amazon SES, ensuring zero latency impact on the user booking transaction."*
-
-5. **How is observability enforced?**
-   > *"We established a centralized observability layer using Amazon CloudWatch. It aggregates container stdout/stderr logs from App Runner, Lambda execution logs, and RDS metrics, coupled with automated alarms that notify administrators if database CPU utilization exceeds 80%."*
