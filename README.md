@@ -99,9 +99,3 @@ npm run dev
 ```bash
 docker compose up --build
 ```
-
-## Team
-
-- **Ansh Niralkumar Mehta** (`24BEE1194`)
-- **Rehansh Shrivastava** (`24BEE1135`)
-
