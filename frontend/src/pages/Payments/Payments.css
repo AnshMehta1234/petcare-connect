@@ -1,0 +1,52 @@
+.payments-page { max-width: 900px; }
+.invoices-list { display: flex; flex-direction: column; gap: 10px; }
+
+.invoice-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 20px;
+}
+.invoice-left { min-width: 120px; }
+.invoice-id { font-weight: 700; font-size: 0.95rem; color: var(--text-heading); }
+.invoice-date { font-size: 0.78rem; color: var(--text-lighter); }
+
+.invoice-center { flex: 1; display: flex; align-items: center; gap: 12px; }
+.invoice-amount { font-size: 1.3rem; font-weight: 800; color: var(--text-heading); }
+
+.invoice-right { flex-shrink: 0; }
+.paid-info { display: flex; flex-direction: column; text-align: right; }
+.paid-method { font-size: 0.8rem; font-weight: 600; text-transform: capitalize; color: var(--success); }
+.paid-date { font-size: 0.7rem; color: var(--text-lighter); }
+
+.pay-methods { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 20px; }
+.pay-method-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.pay-method-option input { display: none; }
+.pay-method-option.selected { border-color: var(--accent); background: var(--warning-bg); }
+.pm-icon { font-size: 1.3rem; }
+.pm-label { font-size: 0.85rem; font-weight: 600; }
+
+.pay-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  background: var(--border-light);
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.pay-total-amount { font-size: 1.4rem; font-weight: 800; color: var(--text-heading); }
+
+@media (max-width: 640px) {
+  .invoice-card { flex-direction: column; align-items: flex-start; gap: 10px; }
+}

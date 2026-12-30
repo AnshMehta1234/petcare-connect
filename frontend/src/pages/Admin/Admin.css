@@ -1,0 +1,35 @@
+.admin-page { max-width: 1000px; }
+
+.vet-verify-list { display: flex; flex-direction: column; gap: 12px; }
+
+.vet-verify-card { padding: 20px; }
+.vv-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.vv-info { flex: 1; }
+.vv-info h4 { margin: 0; }
+.vv-email { font-size: 0.78rem; color: var(--text-lighter); }
+
+.vv-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+.vv-label { font-weight: 600; color: var(--text-light); }
+
+.vv-bio {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  background: var(--border-light);
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.vv-actions { display: flex; gap: 10px; }

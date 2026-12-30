@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+dist/
+build/
+.next/
+out/
+
+# Environments & Secrets (CRITICAL: Never commit keys to GitHub)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+env.txt
+*.env
+*.env.txt
+.env.*
+!.env.example
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+backend/app/__pychache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Logs
+*.log
+
+# Local database & AWS Lambda build artifacts
+backend/package/
+backend/petcare.db
+backend/Dockerfile.txt
+
+# Temp & legacy folders
+extracted_images/
+azure-functions/
+
+# Temporary debug / test / packaging scripts
+/check_bundle.py
+/check_pets_redirect.py
+/create_proper_zip.py
+/debug_cors.mjs
+/inspect_bundle_matches.py
+/inspect_steps.py
+/print_step1115.py
+/test_cors.py
+/test_cors_post.py
+/test_create_pet.py
+/test_deployed_js.py
+/test_edge_register.mjs
+/test_endpoints_redirect.py
+/test_login.py
+/test_register.py
+/test_slash_fix.py
+/update_zip.py
+/backend/parse_trace.py
+/backend/trace_import.py
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backups and archives
+*.zip
+*.tar.gz
+*.rar
+Vetapp.zip

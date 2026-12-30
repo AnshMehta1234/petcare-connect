@@ -1,0 +1,14 @@
+.records-page { max-width: 900px; }
+.records-list { display: flex; flex-direction: column; gap: 12px; }
+
+.record-card { padding: 20px; }
+.record-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; gap: 10px; flex-wrap: wrap; }
+.record-header h4 { margin: 0; font-size: 1rem; }
+.record-species { font-weight: 400; color: var(--text-light); font-size: 0.85rem; }
+.record-date { font-size: 0.78rem; color: var(--text-lighter); }
+.record-vet { font-size: 0.8rem; color: var(--text-light); white-space: nowrap; }
+
+.record-body { display: flex; flex-direction: column; gap: 10px; }
+.record-field { background: var(--border-light); padding: 10px 14px; border-radius: var(--radius); }
+.record-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--primary); margin-bottom: 2px; display: block; }
+.record-field p { font-size: 0.85rem; color: var(--text); line-height: 1.5; margin: 0; }
